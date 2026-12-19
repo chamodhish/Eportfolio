@@ -1,4 +1,5 @@
 # Procédure d'installation GLPI sur Ubuntu Server 
+*Fait par SAMARAKOON Raphael, le 05 mai 2026*
 
 L'Objectif est d'installer GLPI sur un système linux afin de pouvoir gérer un système d'information précis. 
 
@@ -11,7 +12,7 @@ vérifier l'installation du server apache sur linux :
 ```bash 
     apache2 -v
 ```
-**2. MySql/Mariadb**
+**2. La base de donnée Mariadb**
 
 Pour cette procédure, nous utilisons le moteur de base de données MariaDB de préférence à MySql
 ```bash
